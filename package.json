@@ -1,0 +1,5 @@
+"scripts": {
+  "start": "node app.js",
+  "test:unit": "jest tests/unit",
+  "test:integration": "jest tests/integration"
+}
